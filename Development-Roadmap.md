@@ -1,0 +1,57 @@
+This is the public roadmap for Pakyow development. Everything that the core team has decided to include in the framework will be listed here. You can participate in early discussions on the [#code channel in the forums](http://forums.pakyow.org/c/code). Consider this a living document that will evolve as we work towards the next release.
+
+# Next Release: 1.0
+
+We're currently hard at work on the official 1.0 release. Get excited! 🐧
+
+## Release Goals
+
+**1. Pakyow should offer the best out of the box experience for people new to web development and/or Ruby.**
+
+We aren't trying to build a better version of Framework X. Instead, we focus on solving new and interesting problems that nobody else is thinking about. In doing so, we create a unique experience and offer a simple way to build new types of web apps. It's also important for us to optimize for bringing new users into web development. We'll do this in a few ways:
+
+- Have the best user-facing docs possible.
+- Improve error messages to include possible steps to take for resolution.
+- Make it ridiculously easy to get from new project to working feature; do this well and you hook people in.
+
+**2. Pakyow's codebase should be well-architected, well-tested, and well-documented.**
+
+Features are often implemented as experiments that evolve quite a bit from their original implementation. We've learned a lot through this process, but it's also led to a good amount of technical debt. We want revisit the implementation of current features and apply what we've learned. Here are some more specific aspects to this effort:
+
+- Cleanup and simplify the architecture of core features.
+- Write comprehensive inline documentation for the public api.
+- Create proper unit / integration tests, written in a consistent manner.
+- Create feature tests for core features that demonstrate the end-user experience.
+
+**3. Pakyow should be the most performant framework available for Ruby.**
+
+Our approach to routing and views makes the framework quite performant in comparison to alternate approaches. Properly implemented, performance should only improve with regards to response times as well as memory usage. We are less interested in squeezing out every ounce of performance and more interested in just making the framework do less work. If possible, we'd like to hit the following metrics (bearing in mind that metrics depend a lot context and don't mean that much):
+
+- Boot a moderately sized application in less than 250ms.
+- Respond to a request in less than 1ms, including db access and view render.
+- Reduce the memory footprint to less than 50MB per process.
+
+## Refactors & Changes
+
+- Clearer Terminology
+- Multiple App Instances Per Process (Environment)
+- Consistent App State Definition
+- Intelligent Process Reloading
+- Improved Code Loading & Organization
+- Optimized Presenter / StringDoc
+- Better Dependency Exclusion
+
+## New Features
+
+- Data Layer
+- Asset Pipeline
+- Backend View Objects
+- Feature Organization
+- Internationalization
+- Plugin Support
+- Themes
+- Emoji / Icons 🤓
+- View Formatters
+- Better Form Setup
+- Scoped View Versions
+- Worker Helpers
