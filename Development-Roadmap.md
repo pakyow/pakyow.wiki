@@ -38,16 +38,25 @@ Our approach to routing and views makes the framework quite performant in compar
 - Consistent App State Definition
 - Intelligent Process Reloading
 - Improved Code Loading & Organization
-- Optimized Presenter / StringDoc
+- Router Improvements
+- Presenter / StringDoc Optimizations
+- Parity Between Attrs / UIAttrs
+- WebSocket Delivery Guarantees
 - Better Dependency Exclusion
+- Improved Error Messages
+- Ring.js Tests / Docs
+- Pakyow CSS Release
 
 ## New Features
 
 - Data Layer
+- Reflection
 - Asset Pipeline
 - Backend View Objects
 - Feature Organization
 - Internationalization
+- View Query Language
+- Security By Default
 - Plugin Support
 - Themes
 - Emoji / Icons 🤓
@@ -55,3 +64,4 @@ Our approach to routing and views makes the framework quite performant in compar
 - Better Form Setup
 - Scoped View Versions
 - Worker Helpers
+- WebSocket File Uploads
