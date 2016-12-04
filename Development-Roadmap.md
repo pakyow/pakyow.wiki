@@ -6,13 +6,13 @@ We're currently hard at work on the official 1.0 release. Get excited! 🐧
 
 ## Release Goals
 
-**1. Pakyow should offer the best out of the box experience for people new to web development and/or Ruby.**
+**1. Pakyow should offer the best out of the box experience for people new to web dev.**
 
 We aren't trying to build a better version of Framework X. Instead, we focus on solving new and interesting problems that nobody else is thinking about. In doing so, we create a unique experience and offer a simple way to build new types of web apps. It's also important for us to optimize for bringing new users into web development. We'll do this in a few ways:
 
 - Have the best user-facing docs possible.
 - Improve error messages to include possible steps to take for resolution.
-- Make it ridiculously easy to get from new project to working feature; do this well and you hook people in.
+- Make it ridiculously easy to get from new project to working feature.
 
 **2. Pakyow's codebase should be well-architected, well-tested, and well-documented.**
 
