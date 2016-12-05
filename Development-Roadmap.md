@@ -4,6 +4,8 @@ This is the public roadmap for Pakyow development. Everything that the core team
 
 We're currently hard at work on the official 1.0 release. Get excited! 🐧
 
+_Note that we'll be dropping support for all but the latest Ruby release (so probably >= 2.4)._
+
 ## Release Goals
 
 **1. Pakyow should offer the best out of the box experience for people new to web dev.**
