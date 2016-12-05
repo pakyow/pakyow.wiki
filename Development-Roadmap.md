@@ -38,6 +38,7 @@ Our approach to routing and views makes the framework quite performant in compar
 - Multiple App Instances Per Process (Environment)
 - Consistent App State Definition
 - Intelligent Process Reloading
+- Freeze After Booting
 - Improved Code Loading & Organization
 - Router Improvements
 - Presenter / StringDoc Optimizations
