@@ -33,6 +33,7 @@ Our approach to routing and views makes the framework quite performant in compar
 
 ## Refactors & Changes
 
+- ~~Rack 2.0 Support~~
 - Clearer Terminology  
 [discussion](http://forums.pakyow.org/t/clearer-terminology-for-1-0/97)
 - Multiple App Instances Per Process (Environment)
