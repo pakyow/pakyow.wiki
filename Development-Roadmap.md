@@ -37,8 +37,8 @@ Our approach to routing and views makes the framework quite performant in compar
 [discussion](http://forums.pakyow.org/t/clearer-terminology-for-1-0/97)
 - Multiple App Instances Per Process (Environment)
 - Consistent App State Definition
-- Intelligent Process Reloading
 - Freeze After Booting
+- Intelligent Process Reloading
 - Improved Code Loading & Organization
 - Router Improvements
 - Presenter / StringDoc Optimizations
