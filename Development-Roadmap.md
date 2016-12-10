@@ -38,9 +38,12 @@ Our approach to routing and views makes the framework quite performant in compar
 - ~~Rack 2.0 Support~~
 - Clearer Terminology  
 [discussion](http://forums.pakyow.org/t/clearer-terminology-for-1-0/97)
-- Multiple App Instances Per Process (Environment)
+- Multiple App Instances Per Process (Environment)  
+[discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
 - Consistent App State Definition
+[discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
 - Freeze After Booting
+[discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
 - Intelligent Process Reloading
 - Improved Code Loading & Organization
 - Router Improvements
