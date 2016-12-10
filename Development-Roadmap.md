@@ -40,9 +40,9 @@ Our approach to routing and views makes the framework quite performant in compar
 [discussion](http://forums.pakyow.org/t/clearer-terminology-for-1-0/97)
 - Multiple App Instances Per Process (Environment)  
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
-- Consistent App State Definition
+- Consistent App State Definition  
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
-- Freeze After Booting
+- Freeze After Booting  
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98)
 - Intelligent Process Reloading
 - Improved Code Loading & Organization
