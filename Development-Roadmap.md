@@ -44,7 +44,8 @@ Our approach to routing and views makes the framework quite performant in compar
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98) | WIP PR: [#210](https://github.com/pakyow/pakyow/pull/210)
 - Freeze After Booting  
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98) | WIP PR: [#210](https://github.com/pakyow/pakyow/pull/210)
-- Intelligent Process Reloading
+- Intelligent Process Reloading  
+[gist](https://gist.github.com/bryanp/f86f33081ec86c9eecf199e1d6340353)
 - Improved Code Loading & Organization
 - Router Improvements
 - Presenter / StringDoc Optimizations
