@@ -48,6 +48,7 @@ Our approach to routing and views makes the framework quite performant in compar
 [discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219)
 - Improved Code Loading & Organization
 - Router Improvements
+- Shared Partials
 - Presenter / StringDoc Optimizations
 - Parity Between Attrs / UIAttrs
 - WebSocket Delivery Guarantees
