@@ -47,7 +47,7 @@ Our approach to routing and views makes the framework quite performant in compar
 - Intelligent Process Reloading  
 [discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219)
 - Improved Code Loading & Organization  
-[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116)
+[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#220, #221, #222, #223, #224]
 - Router Improvements
 - Shared Partials
 - Presenter / StringDoc Optimizations
