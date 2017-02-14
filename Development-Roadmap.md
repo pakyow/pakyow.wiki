@@ -46,7 +46,8 @@ Our approach to routing and views makes the framework quite performant in compar
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98) | WIP PR: [#210](https://github.com/pakyow/pakyow/pull/210)
 - Intelligent Process Reloading  
 [discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219)
-- Improved Code Loading & Organization
+- Improved Code Loading & Organization  
+[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116)
 - Router Improvements
 - Shared Partials
 - Presenter / StringDoc Optimizations
