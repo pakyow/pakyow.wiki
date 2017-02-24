@@ -53,7 +53,8 @@ Our approach to routing and views makes the framework quite performant in compar
 - Shared Partials  
 [discussion](http://forums.pakyow.org/t/v1-0-shared-partials/121) | Related Issues: [#225](https://github.com/pakyow/pakyow/issues/225), [#226](https://github.com/pakyow/pakyow/issues/226)
 - WebSocket Delivery Guarantees
-- Better Dependency Exclusion
+- Better Dependency Exclusion  
+[discussion](http://forums.pakyow.org/t/pakyow-library-exclusion/43/9) | Related Issues: [#145](https://github.com/pakyow/pakyow/issues/145)
 - Improved Error Messages
 - Ring.js Tests / Docs
 - Pakyow CSS Release
