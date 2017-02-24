@@ -74,6 +74,7 @@ Our approach to routing and views makes the framework quite performant in compar
 - Emoji / Icons 🤓
 - View Formatters
 - Better Form Setup
+  - nested resources
 - Scoped View Versions
 - Worker Helpers
 - WebSocket File Uploads
