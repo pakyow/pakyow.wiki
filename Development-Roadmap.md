@@ -55,13 +55,13 @@ Our approach to routing and views makes the framework quite performant in compar
 - WebSocket Delivery Guarantees
 - Better Dependency Exclusion  
 [discussion](http://forums.pakyow.org/t/pakyow-library-exclusion/43/9) | Related Issues: [#145](https://github.com/pakyow/pakyow/issues/145)
-- Improved Error Messages
 - Ring.js Tests / Docs
-- Pakyow CSS Release
+- Pakyow CSS Release / Docs
 - Presenter Optimizations
   - StringDoc as Evalation
   - Parity Between Attrs / UIAttrs
   - Replace ViewComposer
+- Improved Error Messages
 
 ## New Features
 
