@@ -51,7 +51,7 @@ Our approach to routing and views makes the framework quite performant in compar
 - Router Improvements  
 [discussion](http://forums.pakyow.org/t/v1-0-router-improvements/117) | WIP PR: [#211](https://github.com/pakyow/pakyow/pull/211)
 - Shared Partials  
-[discussion](http://forums.pakyow.org/t/v1-0-shared-partials/121)
+[discussion](http://forums.pakyow.org/t/v1-0-shared-partials/121) | Related Issues: [#225](https://github.com/pakyow/pakyow/issues/225), [#226](https://github.com/pakyow/pakyow/issues/226)
 - Presenter / StringDoc Optimizations
 - Parity Between Attrs / UIAttrs
 - WebSocket Delivery Guarantees
