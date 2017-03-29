@@ -10,28 +10,31 @@ _Note that we'll be dropping support for all but the latest Ruby release (so pro
 
 **1. Pakyow should offer the best out of the box experience for people new to web dev.**
 
-We aren't trying to build a better version of Framework X. Instead, we focus on solving new and interesting problems that nobody else is thinking about. In doing so, we create a unique experience and offer a simple way to build new types of web apps. It's also important for us to optimize for bringing new users into web development. We'll do this in a few ways:
+We aren't trying to build a better version of some other framework. Instead, we focus on solving new and interesting problems that people encounter building for the modern web. Providing advanced features in a beginner-friendly lets us help make the web accessible to the next generation of developers.
 
-- Have the best user-facing docs possible.
-- Improve error messages to include possible steps to take for resolution.
-- Make it ridiculously easy to get from new project to working feature.
+Some related goals:
+
+- Reduce the time involved to go from new project to working feature
+- Have great user-facing docs along with other learning tools (e.g. screencasts)
+- Improve error messages to explain not only what went wrong, but also how to fix the problem
 
 **2. Pakyow's codebase should be well-architected, well-tested, and well-documented.**
 
-Features are often implemented as experiments that evolve quite a bit from their original implementation. We've learned a lot through this process, but it's also led to a good amount of technical debt. We want revisit the implementation of current features and apply what we've learned. Here are some more specific aspects to this effort:
+Features are often implemented as experiments that evolve quite a bit from their original implementation. We've learned a lot through this process, but it's also created quite a bit of technical debt. We want revisit the implementation of current features and rearchitect them based on how we now know they should work. Here are some more specific aspects to this effort:
 
-- Cleanup and simplify the architecture of core features.
-- Write comprehensive inline documentation for the public api.
-- Create proper unit / integration tests, written in a consistent manner.
-- Create feature tests for core features that demonstrate the end-user experience.
+- Simplify the architecture of core features
+- Write comprehensive inline documentation for the public api
+- Create proper unit tests, along with feature tests for each documented feature
 
 **3. Pakyow should be the most performant framework available for Ruby.**
 
-Our approach to routing and views makes the framework quite performant in comparison to alternate approaches. Properly implemented, performance should only improve with regards to response times as well as memory usage. We are less interested in squeezing out every ounce of performance and more interested in just making the framework do less work. If possible, we'd like to hit the following metrics (bearing in mind that metrics depend a lot context and don't mean that much):
+Our approach to routing and views makes the framework quite performant. Properly implemented, performance should only improve in terms of response times and memory usage. It's important to note that we are far less interested in squeezing out every possible bit of performance and more interested in simply doing less work. Call it sane performance.
 
-- Boot a moderately sized application in less than 250ms.
-- Respond to a request in less than 1ms, including db access and view render.
-- Reduce the memory footprint to less than 50MB per process.
+We'd like to hit the following metrics (bearing in mind that metrics depend a lot context and don't mean that much):
+
+- Boot a moderately sized application in less than 250ms
+- Respond to a request in less than 1ms, including db access and view render
+- Reduce the memory footprint to less than 50MB per process
 
 ## Refactors & Changes
 
