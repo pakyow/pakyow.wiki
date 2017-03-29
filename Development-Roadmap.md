@@ -20,7 +20,9 @@ Some related goals:
 
 **2. Pakyow's codebase should be well-architected, well-tested, and well-documented.**
 
-Features are often implemented as experiments that evolve quite a bit from their original implementation. We've learned a lot through this process, but it's also created quite a bit of technical debt. We want revisit the implementation of current features and rearchitect them based on how we now know they should work. Here are some more specific aspects to this effort:
+Features are often implemented as experiments that evolve quite a bit from their original implementation. We've learned a lot through this process, but it's also created quite a bit of technical debt. We want revisit the implementation of current features and rearchitect them based on how we now know they should work.
+
+Here are some more specific aspects to this effort:
 
 - Simplify the architecture of core features
 - Write comprehensive inline documentation for the public api
@@ -30,11 +32,13 @@ Features are often implemented as experiments that evolve quite a bit from their
 
 Our approach to routing and views makes the framework quite performant. Properly implemented, performance should only improve in terms of response times and memory usage. It's important to note that we are far less interested in squeezing out every possible bit of performance and more interested in simply doing less work. Call it sane performance.
 
-We'd like to hit the following metrics (bearing in mind that metrics depend a lot context and don't mean that much):
+We'd like to hit the following metrics:
 
 - Boot a moderately sized application in less than 250ms
 - Respond to a request in less than 1ms, including db access and view render
 - Reduce the memory footprint to less than 50MB per process
+
+Keep in mind that metrics depend a lot context and honestly don't mean that much.
 
 ## Refactors & Changes
 
