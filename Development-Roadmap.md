@@ -55,39 +55,65 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 [discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219)
 - Improved Code Loading & Organization  
 [discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#220](https://github.com/pakyow/pakyow/issues/220), [#221](https://github.com/pakyow/pakyow/issues/221), [#222](https://github.com/pakyow/pakyow/issues/222), [#223](https://github.com/pakyow/pakyow/issues/223), [#224](https://github.com/pakyow/pakyow/issues/224)
+- Dependency Exclusion  
+[discussion](http://forums.pakyow.org/t/pakyow-library-exclusion/43/9) | Related Issues: [#145](https://github.com/pakyow/pakyow/issues/145)
+- Improved Error Messages
+
+### pakyow/core
+
 - ~~Router Improvements~~  
 [discussion](http://forums.pakyow.org/t/v1-0-router-improvements/117) | PR: [#211](https://github.com/pakyow/pakyow/pull/211)
+
+### pakyow/presenter
+
 - Shared Partials  
 [discussion](http://forums.pakyow.org/t/v1-0-shared-partials/121) | Related Issues: [#225](https://github.com/pakyow/pakyow/issues/225), [#226](https://github.com/pakyow/pakyow/issues/226)
-- WebSocket Delivery Guarantees  
-Related Issues: [#237](https://github.com/pakyow/pakyow/issues/237)
-- Better Dependency Exclusion  
-[discussion](http://forums.pakyow.org/t/pakyow-library-exclusion/43/9) | Related Issues: [#145](https://github.com/pakyow/pakyow/issues/145)
-- Ring.js Tests / Docs
-- Pakyow CSS Release / Docs
-- Presenter Optimizations
-  - StringDoc as Evalation
+- Optimizations
+  - StringDoc Evaluation
   - Parity Between Attrs / UIAttrs
   - Replace ViewComposer
-- Improved Error Messages
+
+### pakyow/realtime
+
+- WebSocket Delivery Guarantees  
+Related Issues: [#237](https://github.com/pakyow/pakyow/issues/237)
 
 ## New Features
 
 - Data Layer
 - Reflection
 - Asset Pipeline
-- Backend View Objects
 - Feature Organization  
 [discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#223](https://github.com/pakyow/pakyow/issues/223)
 - Internationalization
-- View Query Language
 - Security By Default
-- Plugin Support
+- Plugins
 - Themes
-- Emoji / Icons 🤓
+- Workers
+
+### pakyow/presenter
+
+- Backend View Objects
+- View Query Language
+- Emoji / Icons 😎 
 - View Formatters
 - Better Form Setup
   - nested resources
 - Scoped View Versions
-- Worker Helpers
+
+### pakyow/realtime
+
 - WebSocket File Uploads
+
+### pakyow/ui
+
+- Bidirectional Component Messaging
+
+## Ring.js
+
+- Tests / Docs
+- NPM Release
+
+## Pakyow.css
+
+- Official Release / Docs
