@@ -88,7 +88,7 @@ Related Issues: [#238](https://github.com/pakyow/pakyow/issues/238)
 - Feature Organization  
 [discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#223](https://github.com/pakyow/pakyow/issues/223)
 - Internationalization
-- Security By Default
+- ~~Security By Default~~
 - Plugins
 - Themes
 - Workers
