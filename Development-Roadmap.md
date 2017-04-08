@@ -76,7 +76,8 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 - Reflection
 - Asset Pipeline
 - Backend View Objects
-- Feature Organization
+- Feature Organization  
+[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#223](https://github.com/pakyow/pakyow/issues/223)
 - Internationalization
 - View Query Language
 - Security By Default
