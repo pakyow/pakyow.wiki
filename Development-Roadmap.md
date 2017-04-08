@@ -59,7 +59,8 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 [discussion](http://forums.pakyow.org/t/v1-0-router-improvements/117) | PR: [#211](https://github.com/pakyow/pakyow/pull/211)
 - Shared Partials  
 [discussion](http://forums.pakyow.org/t/v1-0-shared-partials/121) | Related Issues: [#225](https://github.com/pakyow/pakyow/issues/225), [#226](https://github.com/pakyow/pakyow/issues/226)
-- WebSocket Delivery Guarantees
+- WebSocket Delivery Guarantees  
+Related Issues: [#237](https://github.com/pakyow/pakyow/issues/237)
 - Better Dependency Exclusion  
 [discussion](http://forums.pakyow.org/t/pakyow-library-exclusion/43/9) | Related Issues: [#145](https://github.com/pakyow/pakyow/issues/145)
 - Ring.js Tests / Docs
