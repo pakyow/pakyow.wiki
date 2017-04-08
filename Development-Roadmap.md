@@ -52,7 +52,7 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 - Freeze After Booting  
 [discussion](http://forums.pakyow.org/t/multiple-app-instances-per-process-environment/98) | WIP PR: [#210](https://github.com/pakyow/pakyow/pull/210)
 - Intelligent Process Reloading  
-[discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219)
+[discussion](http://forums.pakyow.org/t/intelligent-process-reloading/115) | Related Issues: [#219](https://github.com/pakyow/pakyow/issues/219) | PR: [#257](https://github.com/pakyow/pakyow/pull/257)
 - Improved Code Loading & Organization  
 [discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#220](https://github.com/pakyow/pakyow/issues/220), [#221](https://github.com/pakyow/pakyow/issues/221), [#222](https://github.com/pakyow/pakyow/issues/222), [#223](https://github.com/pakyow/pakyow/issues/223), [#224](https://github.com/pakyow/pakyow/issues/224)
 - Dependency Exclusion  
