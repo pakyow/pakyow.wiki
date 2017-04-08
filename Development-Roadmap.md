@@ -77,6 +77,8 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 
 - WebSocket Delivery Guarantees  
 Related Issues: [#237](https://github.com/pakyow/pakyow/issues/237)
+- Deferred socket messaging
+Related Issues: [#238](https://github.com/pakyow/pakyow/issues/238)
 
 ## New Features
 
