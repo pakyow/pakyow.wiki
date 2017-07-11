@@ -80,7 +80,7 @@ view.container(:foo)
 
 **`partial `**
 
-Finds a partial by name. Returns a view or nil.
+Finds a partial by name. Returns a view set.
 
 ```ruby
 view.partial(:foo)
@@ -88,7 +88,7 @@ view.partial(:foo)
 
 **`component `**
 
-Finds a component by name. Returns a view or nil.
+Finds a component by name. Returns a view set.
 
 ```ruby
 view.component(:foo)
@@ -96,7 +96,7 @@ view.component(:foo)
 
 **`form `**
 
-Finds a form by scope. Returns a view or nil.
+Finds a form by scope. Returns a view set.
 
 ```ruby
 view.form(:post)
