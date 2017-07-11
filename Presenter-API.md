@@ -1,8 +1,11 @@
-Definition of the 1.0 Presenter API for `View`, `ViewSet`, and `Presenter`.
+Definition of the 1.0 Presenter API for `View`, `ViewSet`, `Presenter`, and a handful of subclasses.
 
 **For Consideration:**
 
 * Should we combine `match` and `repeat`? The only difference is if a block is given or not.
+* Have we ever used the `with_index` transformation methods in practice?
+* Will form objects be created implicitly by `find` or must `form` be used to get the full behavior?
+  * Related: will forms have presenters? Can we automatically set them up to some extent?
 
 **Significant View Types**
 
@@ -15,30 +18,121 @@ Defined as significant in `StringDoc`. Probably accessible through `View`.
 * form
 * scoped
 
-## View
+## `View`
 
 _Single view, which is either a doc or a node._
 
 ### Traversal
 
-find
-with, for, for_with_index
+Methods for narrowing to a specific part of the view.
 
-* container(:name)
-* partial(:name)
-* component(:name)
-* form(:scoped)
+**`find`**
+
+Finds a specific scoped node within the view, returning a new view set (even if the set is empty).
+
+Note that internally we still keep up with whether a node is a scope (a scoped node that contains a prop) or a prop (a scoped node that doesn't contain a scoped child). Requiring the developer to know what node is a scope vs a prop is unnecessary; both scopes and props can be traversed and interacted with in the same way.
+
+Given this view:
+
+```html
+<div@post>
+  <p@body>body goes here</p>
+</div>
+```
+
+The top level scope can be found:
+
+```ruby
+view.find(:post)
+```
+
+Traversal through `n` scopes is also possible in a single method call:
+
+```ruby
+view.find(:post, :body, ...)
+```
+
+The above example is equivalent to:
+
+```ruby
+view.find(:post).find(:body).find(...)
+```
+
+**`with`**
+
+Creates a context in which the view can be further manipulated. Returns the resulting view.
+
+```ruby
+view.with do |view|
+  ...
+end
+```
+
+This is more for organization as anything else, though it could be thought of as a transaction for transformations.
+
+**`container `**
+
+Finds a container by name. Returns a view or nil.
+
+```ruby
+view.container(:foo)
+```
+
+**`partial `**
+
+Finds a partial by name. Returns a view or nil.
+
+```ruby
+view.partial(:foo)
+```
+
+**`component `**
+
+Finds a component by name. Returns a view or nil.
+
+```ruby
+view.component(:foo)
+```
+
+**`form `**
+
+Finds a form by scope. Returns a view or nil.
+
+```ruby
+view.form(:post)
+```
 
 ### Transformation
 
-append, prepend, after, before, replace, title=, remove, clear, text=, html=
-match, repeat, repeat_with_index, bind, bind_with_index, apply, mixin
+Methods that transform the view with data.
+
+**`transform`**
+
+TODO
+
+**`set`**
+
+TODO
+
+**`present`**
+
+TODO
+
+### Modification
+
+General modification methods.
+
+append, prepend, after, before, replace, remove, clear, text=, html=, title=
 
 ### Attributes
+
+Methods for dealing with attributes of the view.
 
 attrs, attributes
 
 ### Introspection
+
+Methods for learning more about a view.
 
 title, html, text, scoped_as, ==, name, type
 
@@ -51,20 +145,32 @@ title, html, text, scoped_as, ==, name, type
 
 ### Initialization
 
+Methods for creating new view objects.
+
 new, self.load
 
 ### Rendering
 
+Methods for rendering a view.
+
 to_html, to_s
 
-## ViewSet
+## `ViewSet`
 
 _Set of `View` objects that can be acted on at once._
 
+**`for`**
+
+Yields a view and its matching data.
+
+**`for_with_index `**
+
 TODO
 
-## Presenter
+## `Presenter`
 
 _Presents a `View` object in context of a request._
 
-TODO
+mixin
+
+## `Form`
