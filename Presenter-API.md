@@ -123,6 +123,8 @@ view.bind(post: { title: "..." })
 view.find(:post).bind(title: "...")
 ```
 
+`bind` optionally accepts a block, which is yielded the view and object for each binding.
+
 **`transform`**
 
 _Previously known as `match`._
@@ -159,11 +161,15 @@ Resulting view:
 </div>
 ```
 
+`transform` optionally accepts a block, which is yielded the transformed view and object for each transformation.
+
 **`present`**
 
 _Previously known as `apply`._
 
 Tranforms the view, then binds data to it.
+
+`present` optionally accepts a block, which is yielded the presented view and object for each presentation.
 
 ### Modification
 
