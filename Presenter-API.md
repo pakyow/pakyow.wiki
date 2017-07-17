@@ -106,17 +106,64 @@ view.form(:post)
 
 Methods that transform the view with data.
 
+**`bind`**
+
+Recursively binds values to a view.
+
+```html
+<div@post>
+  <h1@title></h1>
+</div>
+```
+
+```ruby
+view.bind(post: { title: "..." })
+
+# or
+view.find(:post).bind(title: "...")
+```
+
 **`transform`**
 
-TODO
+_Previously known as `match`._
 
-**`set`**
+Transforms a view to match the shape of the data.
 
-TODO
+```html
+<div@post>
+  <h1@title></h1>
+  <p@body></p>
+</div>
+```
+
+```ruby
+view.find(:post).transform({})
+```
+
+Resulting view:
+
+```html
+<div@post>
+</div>
+```
+
+```ruby
+view.find(:post).transform(title: "foo")
+```
+
+Resulting view:
+
+```html
+<div@post>
+  <h1@title>foo</h1>
+</div>
+```
 
 **`present`**
 
-TODO
+_Previously known as `apply`._
+
+Tranforms the view, then binds data to it.
 
 ### Modification
 
