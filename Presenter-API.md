@@ -2,8 +2,10 @@ Definition of the 1.0 Presenter API for `View`, `ViewSet`, `Presenter`, and a ha
 
 **For Consideration:**
 
-* Should we combine `match` and `repeat`? The only difference is if a block is given or not.
-* Have we ever used the `with_index` transformation methods in practice?
+* Both `match` and `repeat` have been combined as `transform`.
+  * The only difference between these methods was that one accepts a block, the other doesn't.
+* The `with_index` transformation methods have been removed from the spec.
+  * I don't know that they've ever been used in in practice?
 * Will form objects be created implicitly by `find` or must `form` be used to get the full behavior?
   * Related: will forms have presenters? Can we automatically set them up to some extent?
 
@@ -161,7 +163,7 @@ Resulting view:
 </div>
 ```
 
-`transform` optionally accepts a block, which is yielded the transformed view and object for each transformation.
+Optionally accepts a block, which is yielded the transformed view and object for each transformation.
 
 **`present`**
 
@@ -169,7 +171,7 @@ _Previously known as `apply`._
 
 Tranforms the view, then binds data to it.
 
-`present` optionally accepts a block, which is yielded the presented view and object for each presentation.
+Optionally accepts a block, which is yielded the presented view and object for each presentation.
 
 ### Modification
 
