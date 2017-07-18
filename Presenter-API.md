@@ -177,21 +177,70 @@ Optionally accepts a block, which is yielded the presented view and object for e
 
 General modification methods.
 
-append, prepend, after, before, replace, remove, clear, text=, html=, title=
+**`append`**
+
+Appends a string, view, or view set as a child to the view.
+
+**`prepend`**
+
+Prepends a string, view, or view set as a child to the view.
+
+**`after`**
+
+Inserts a string, view, or view set after the view.
+
+**`before`**
+
+Inserts a string, view, or view set before the view.
+
+**`replace`**
+
+Replaces the view with a string, view, or view set.
+
+**`remove`**
+
+Removes the view.
+
+**`clear`**
+
+Removes the view's children.
+
+**`text=`**
+
+Sets the view's text (works like `innerText` in JavaScript).
+
+**`html=`**
+
+Sets the view's html (works like `innerHTML` in JavaScript).
 
 ### Attributes
 
 Methods for dealing with attributes of the view.
 
-attrs, attributes
+**`attributes`**
+
+Returns an attributes object for the view.
+
+_Aliased as `attrs`._
+
+**`attributes=`**
+
+Sets multiple attributes for the view at once. Accepts a hash or attributes object.
+
+If a key is present, it will override what is set on the view. Otherwise, the attribute on the view will remain.
+
+_Aliased as `attrs=`._
+
+### Front Matter
+
+TODO
 
 ### Introspection
 
 Methods for learning more about a view.
 
-title, html, text, scoped_as, ==, name, type
+html, text, scoped_as, ==, name, type
 
-* title?
 * container?
 * partial?
 * component?
@@ -222,10 +271,32 @@ Yields a view and its matching data.
 
 TODO
 
+## `Attributes`
+
+_Gets and sets attributes on a `View`._
+
+## `AttributesSet`
+
+_Gets and sets attributes on a `ViewSet`._
+
+TODO: is there a need for this since it'll be the same api as `Attributes`?
+
 ## `Presenter`
 
 _Presents a `View` object in context of a request._
 
-mixin
+**`mixin`**
+
+TODO
+
+**`title=`**
+
+Gets the title (available only on full presenters).
+
+**`title`**
+
+Sets the title (available only on full presenters).
 
 ## `Form`
+
+TODO
