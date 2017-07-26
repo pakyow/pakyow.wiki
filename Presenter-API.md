@@ -256,13 +256,13 @@ Front matter in partials is scoped only to the partial, meaning it cannot access
 
 Methods for learning more about a view.
 
-html, text, scoped_as, ==, name, type
+html, text, ==, type, name
 
 * container?
 * partial?
 * component?
 * form?
-* scoped?
+* decorated?
 
 ### Initialization
 
