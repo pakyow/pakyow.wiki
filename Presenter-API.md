@@ -156,7 +156,7 @@ Resulting view:
 
 ```html
 <div@post>
-  <h1@title>foo</h1>
+  <h1@title></h1>
 </div>
 ```
 
