@@ -224,7 +224,7 @@ _Aliased as `attrs`._
 
 Sets multiple attributes for the view at once. Accepts a hash or attributes object.
 
-If a key is present, it will override what is set on the view. Otherwise, the attribute on the view will remain.
+This method will always override what attributes are already set on the view.
 
 _Aliased as `attrs=`._
 
