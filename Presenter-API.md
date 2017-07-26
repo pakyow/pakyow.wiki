@@ -2,12 +2,9 @@ Definition of the 1.0 Presenter API for `View`, `ViewSet`, `Presenter`, and a ha
 
 **For Consideration:**
 
-* Both `match` and `repeat` have been combined as `transform`.
-  * The only difference between these methods was that one accepts a block, the other doesn't.
-* The `with_index` transformation methods have been removed from the spec.
-  * I don't know that they've ever been used in in practice?
 * Will form objects be created implicitly by `find` or must `form` be used to get the full behavior?
   * Related: will forms have presenters? Can we automatically set them up to some extent?
+* Should `component`, `partial`, and other traversal methods that return a set be plural?
 
 **Significant View Types**
 
