@@ -282,13 +282,11 @@ to_html, to_s
 
 _Set of `View` objects that can be acted on at once._
 
+TODO: each, attributes, ==, remove, to_a, to_html, to_s, <<, append, first, last, delete, concat, [], length, find, with, transform, bind, present, other view modification methods (?), name (scope name via find)
+
 **`for`**
 
 Yields a view and its matching data.
-
-**`for_with_index `**
-
-TODO
 
 ## `Attributes`
 
