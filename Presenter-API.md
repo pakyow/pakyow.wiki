@@ -230,7 +230,27 @@ _Aliased as `attrs=`._
 
 ### Front Matter
 
-TODO
+Front matter will be more useful in 1.0 via the `info` method (available on view).
+
+Given this view:
+
+```html
+---
+foo: bar
+---
+
+...
+```
+
+The info can be accessed:
+
+```ruby
+view.info(:foo)
+```
+
+Front matter can be defined on any layout, page, or partial. Info will be merged for layouts/pages during compilation.
+
+Front matter in partials is scoped only to the partial, meaning it cannot access front matter defined on the including view.
 
 ### Introspection
 
