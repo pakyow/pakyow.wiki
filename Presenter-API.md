@@ -5,6 +5,8 @@ Definition of the 1.0 Presenter API for `View`, `ViewSet`, `Presenter`, and a ha
 * Will form objects be created implicitly by `find` or must `form` be used to get the full behavior?
   * Related: will forms have presenters? Can we automatically set them up to some extent?
 * Should `component`, `partial`, and other traversal methods that return a set be plural?
+* Need a better way of defining navigations. For example, currently you have to add a binding to setup a link. This seems wrong. Instead, perhaps we define navigations both on the backend and the frontend.
+* Consider exposing semantic elements to the backend (e.g. nav, header, footer, main, section, article).
 
 **Significant View Types**
 
