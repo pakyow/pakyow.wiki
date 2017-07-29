@@ -8,7 +8,7 @@ _Note that we'll be dropping support for all but the latest Ruby release (so pro
 
 ## Release Goals
 
-**1. Pakyow should offer the best out of the box experience for people new to web dev.**
+**1. Pakyow should offer a great out of the box experience for people new to web dev.**
 
 We aren't trying to build a better version of some other framework. Instead, we focus on solving new and interesting problems that people encounter building for the modern web. Providing advanced features in a beginner-friendly lets us help make the web accessible to the next generation of developers.
 
@@ -28,7 +28,7 @@ Here are some more specific aspects to this effort:
 - Write comprehensive inline documentation for the public api
 - Create proper unit tests, along with feature tests for each documented feature
 
-**3. Pakyow should be the most performant framework available for Ruby.**
+**3. Pakyow should be as performant as possible.**
 
 Our approach to routing and views makes the framework quite performant. Properly implemented, performance should only improve in terms of response times and memory usage. It's important to note that we are far less interested in squeezing out every possible bit of performance and more interested in simply doing less work. Call it sane performance.
 
@@ -77,21 +77,17 @@ Keep in mind that metrics depend a lot context and honestly don't mean that much
 
 - WebSocket Delivery Guarantees  
 Related Issues: [#237](https://github.com/pakyow/pakyow/issues/237)
-- Deferred Socket Messaging  
-Related Issues: [#238](https://github.com/pakyow/pakyow/issues/238)
+
+### pakyow/ui
+
+- Deprecate Mutators / Mutations
+  - replaced with presenters / data objects
 
 ## New Features
 
 - Data Layer
-- Reflection
 - Asset Pipeline
-- Feature Organization  
-[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#223](https://github.com/pakyow/pakyow/issues/223)
-- Internationalization
 - ~~Security By Default~~
-- Plugins
-- Themes
-- Workers
 
 ### pakyow/presenter
 
@@ -103,19 +99,31 @@ Related Issues: [#238](https://github.com/pakyow/pakyow/issues/238)
   - nested resources
 - Scoped View Versions
 
-### pakyow/realtime
-
-- WebSocket File Uploads
-
-### pakyow/ui
-
-- Bidirectional Component Messaging
-
-## Ring.js
+## Ring
 
 - Tests / Docs
 - NPM Release
 
-## Pakyow.css
+## Footwork
 
 - Official Release / Docs
+
+# Future
+
+- Feature Organization  
+[discussion](http://forums.pakyow.org/t/v1-0-code-loading-organization/116) | Related Issues: [#223](https://github.com/pakyow/pakyow/issues/223)
+- Plugins
+- Themes
+- Workers
+- Internationalization
+- Reflection
+
+## pakyow/realtime
+
+- Deferred Socket Messaging  
+Related Issues: [#238](https://github.com/pakyow/pakyow/issues/238)
+- WebSocket File Uploads
+
+## pakyow/ui
+
+- Bidirectional Component Messaging
